@@ -1,14 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T04:31:51.092Z",
+  "updatedAt": "2026-12-10T08:42:47.442Z",
   "latestCheckIn": {
-    "date": "2026-12-09T04:31:49.963Z",
+    "date": "2026-12-10T08:42:46.053Z",
     "status": "already_checked",
     "source": "cloud",
-    "contCount": 74,
-    "sumCount": 417
+    "contCount": 75,
+    "sumCount": 418
   },
   "records": [
+    {
+      "date": "2026-12-10T08:42:47.441Z",
+      "runId": "48507106647-1",
+      "status": "won",
+      "prizeName": "65矿石",
+      "prizeImage": "https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/32ed6a7619934144882d841761b63d3c~tplv-k3u1fbpfcp-no-mark:0:0:0:0.image",
+      "lotteryType": 1,
+      "message": "抽中 65矿石",
+      "freeCount": 1
+    },
     {
       "date": "2026-12-09T04:31:51.092Z",
       "runId": "48229084981-1",
@@ -461,6 +471,13 @@
     }
   ],
   "checkIns": [
+    {
+      "date": "2026-12-10T08:42:46.053Z",
+      "status": "already_checked",
+      "contCount": 75,
+      "sumCount": 418,
+      "source": "cloud"
+    },
     {
       "date": "2026-12-09T04:31:49.963Z",
       "status": "already_checked",
