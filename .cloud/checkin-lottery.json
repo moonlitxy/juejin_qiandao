@@ -1,14 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:52:56.451Z",
+  "updatedAt": "2026-12-25T23:40:28.961Z",
   "latestCheckIn": {
-    "date": "2026-12-24T23:52:54.284Z",
+    "date": "2026-12-25T23:40:26.698Z",
     "status": "checked",
     "source": "cloud",
-    "contCount": 90,
-    "sumCount": 433
+    "contCount": 91,
+    "sumCount": 434
   },
   "records": [
+    {
+      "date": "2026-12-25T23:40:28.961Z",
+      "runId": "51865566889-1",
+      "status": "won",
+      "prizeName": "19矿石",
+      "prizeImage": "https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/32ed6a7619934144882d841761b63d3c~tplv-k3u1fbpfcp-no-mark:0:0:0:0.image",
+      "lotteryType": 1,
+      "message": "抽中 19矿石",
+      "freeCount": 1
+    },
     {
       "date": "2026-12-24T23:52:56.450Z",
       "runId": "51689455131-1",
@@ -621,6 +631,13 @@
     }
   ],
   "checkIns": [
+    {
+      "date": "2026-12-25T23:40:26.698Z",
+      "status": "checked",
+      "contCount": 91,
+      "sumCount": 434,
+      "source": "cloud"
+    },
     {
       "date": "2026-12-24T23:52:54.284Z",
       "status": "checked",
