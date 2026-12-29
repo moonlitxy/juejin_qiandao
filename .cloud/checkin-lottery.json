@@ -1,14 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:27:10.618Z",
+  "updatedAt": "2026-12-29T02:45:13.726Z",
   "latestCheckIn": {
-    "date": "2026-12-27T23:27:08.009Z",
-    "status": "checked",
+    "date": "2026-12-29T02:45:13.362Z",
+    "status": "already_checked",
     "source": "cloud",
-    "contCount": 93,
-    "sumCount": 436
+    "contCount": 94,
+    "sumCount": 437
   },
   "records": [
+    {
+      "date": "2026-12-29T02:45:13.725Z",
+      "runId": "52435354759-1",
+      "status": "failed",
+      "prizeName": null,
+      "prizeImage": null,
+      "lotteryType": null,
+      "message": "抽奖异常: page.evaluate: ReferenceError: sleep is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:17:13)\n    at async <anonymous>:337:30",
+      "freeCount": null
+    },
     {
       "date": "2026-12-27T23:27:10.618Z",
       "runId": "52187951953-1",
@@ -651,6 +661,13 @@
     }
   ],
   "checkIns": [
+    {
+      "date": "2026-12-29T02:45:13.362Z",
+      "status": "already_checked",
+      "contCount": 94,
+      "sumCount": 437,
+      "source": "cloud"
+    },
     {
       "date": "2026-12-27T23:27:08.009Z",
       "status": "checked",
